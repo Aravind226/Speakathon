@@ -1,10 +1,7 @@
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 0.04, "duration": 1.2, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 0.64, "duration": 1.1999999999999997, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 1.24, "duration": 1.2, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 1.8399999999999999, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 2.44, "duration": 1.1999999999999997, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 3.04, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 3.6399999999999997, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 4.24, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 4.84, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
-{"audio_filepath": "/tmp/freesound_community-female-babble-45052_processed.wav", "offset": 5.4399999999999995, "duration": 0.6900000000000004, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 0.12, "duration": 1.1999999999999997, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 0.72, "duration": 1.2, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 1.3199999999999998, "duration": 1.1999999999999997, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 1.92, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 2.52, "duration": 1.1999999999999997, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 3.12, "duration": 1.2000000000000002, "label": "UNK", "uniq_id": null}
+{"audio_filepath": "/tmp/demo2_processed.wav", "offset": 3.7199999999999998, "duration": 1.056, "label": "UNK", "uniq_id": null}

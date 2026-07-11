@@ -389,6 +389,12 @@ Any format supported by FFmpeg.
 
 ---
 
+## Demo Video
+
+[Watch the demo on YouTube](## Demo Video
+
+[Watch the demo on YouTube](https://youtu.be/VIDEO_ID))
+
 # Future Improvements
 
 - Speaker-attributed transcripts

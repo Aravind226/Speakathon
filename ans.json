@@ -1,0 +1,48 @@
+{
+    "language": "kn",
+    "language_probability": 1,
+    "transcript": "odynamics.",
+    "segments": [
+        {
+            "start": 0.24,
+            "end": 5.24,
+            "text": "odynamics."
+        }
+    ],
+    "speakers": [
+        {
+            "speaker": "speaker_0",
+            "segments": 1,
+            "speech": {
+                "prediction": "typical",
+                "vote_percentage": {
+                    "typical": 100.0
+                },
+                "average_probability": {
+                    "typical": 1.0,
+                    "atypical": 0.0
+                }
+            },
+            "gender": {
+                "prediction": "female",
+                "vote_percentage": {
+                    "female": 100.0
+                },
+                "average_probability": {
+                    "female": 0.9903,
+                    "male": 0.0097
+                }
+            },
+            "ac": {
+                "prediction": "adult",
+                "vote_percentage": {
+                    "adult": 100.0
+                },
+                "average_probability": {
+                    "adult": 1.0,
+                    "child": 0.0
+                }
+            }
+        }
+    ]
+}
